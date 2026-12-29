@@ -1,4 +1,4 @@
-# LaserHarp
+# LaserHarp — Virtual laser harp for the browser and VST3
 
 Hold the mouse button and sweep across the laser beams, touch a string or play the keyboard row shown on screen. Change the scale and root to try a new voicing.
 
