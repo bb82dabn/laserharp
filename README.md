@@ -1,8 +1,12 @@
-# laserharp  
-Browser-based Laser Harp instrument for interactive musical performance and experimentation
+# LaserHarp
 
-## Description  
-laserharp is a lightweight web server delivering a browser-based laser harp instrument interface. It serves static assets including an interactive HTML5 canvas UI that simulates a laser harp, enabling users to play beams with mouse, touch, or keyboard and experiment with musical scales, root keys, waveforms, and effects directly in the browser.
+Hold the mouse button and sweep across the laser beams, touch a string or play the keyboard row shown on screen. Change the scale and root to try a new voicing.
+
+**[Play in your browser](https://bb82dabn.github.io/laserharp/)** · [Download VST3 for Windows or Linux](https://github.com/bb82dabn/laserharp/releases/latest) · [Build the plug-in](plugin/README.md)
+
+[![Hold and sweep across the beams](docs/play-guide.svg)](https://bb82dabn.github.io/laserharp/)
+
+Other instruments by Brian Bouchard · [Ricochet](https://github.com/bb82dabn/ricochet) · [Theremouse](https://github.com/bb82dabn/theremouse)
 
 ## Features  
 - **Static file server** serving the laser harp web interface on port 4049  
@@ -51,7 +55,7 @@ The project consists of a single Node.js HTTP server (`server.js`) that serves s
 
 1. Clone the repository:  
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/bb82dabn/laserharp.git
    cd laserharp
    ```
 
